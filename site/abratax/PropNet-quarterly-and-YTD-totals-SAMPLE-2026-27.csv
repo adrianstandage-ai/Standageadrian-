@@ -1,0 +1,32 @@
+﻿"PropNet quarterly totals for MTD","Tax year 2026/27"
+"UK property income, standard quarters (6 April to 5 April). Your share of jointly owned properties. Capital improvements are left out."
+
+"EACH QUARTER"
+"Category","Q1 6 Apr to 5 Jul","Q2 6 Jul to 5 Oct","Q3 6 Oct to 5 Jan","Q4 6 Jan to 5 Apr","Year total"
+"Rent and other property income",5025.00,5025.00,0.00,0.00,10050.00
+"Premises running costs",0.00,660.00,0.00,0.00,660.00
+"Repairs and maintenance",180.00,0.00,0.00,0.00,180.00
+"Professional fees",150.00,0.00,95.00,0.00,245.00
+"Cost of services",0.00,0.00,0.00,0.00,0.00
+"Travel costs",0.00,36.00,0.00,0.00,36.00
+"Other allowable property expenses",0.00,0.00,0.00,0.00,0.00
+"Residential property finance costs",310.00,310.00,0.00,0.00,620.00
+"Replacement of domestic items",0.00,0.00,0.00,0.00,0.00
+"Total expenses, excluding residential finance costs (consolidated expenses)",330.00,696.00,95.00,0.00,1121.00
+
+"YEAR TO DATE (running totals at the end of each quarter)"
+"Category","To 5 Jul","To 5 Oct","To 5 Jan","To 5 Apr"
+"Rent and other property income",5025.00,10050.00,10050.00,10050.00
+"Premises running costs",0.00,660.00,660.00,660.00
+"Repairs and maintenance",180.00,180.00,180.00,180.00
+"Professional fees",150.00,150.00,245.00,245.00
+"Cost of services",0.00,0.00,0.00,0.00
+"Travel costs",0.00,36.00,36.00,36.00
+"Other allowable property expenses",0.00,0.00,0.00,0.00
+"Residential property finance costs",310.00,620.00,620.00,620.00
+"Replacement of domestic items",0.00,0.00,0.00,0.00
+"Total expenses, excluding residential finance costs (consolidated expenses)",330.00,1026.00,1121.00,1121.00
+
+"Some tools put replacement of domestic items in the end of year figures instead. Check your bridging software's import format before you upload."
+"PropNet does not send anything to HMRC. Use these totals with HMRC-recognised software, or give them to your accountant."
+"PropNet is a record-keeping and tax calculation utility tool. It does not provide regulated tax, legal, or accounting advice. Figures generated are based on user input. Please verify final figures with a qualified UK accountant or HMRC before filing."
